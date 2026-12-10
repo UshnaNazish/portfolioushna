@@ -62,7 +62,7 @@ const LoadingScreen = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.2 }}
       >
-        Creative Portfolio
+        Ushna Nazish
       </Logo>
       
       <LoadingBar>
@@ -78,7 +78,7 @@ const LoadingScreen = () => {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.5 }}
       >
-        Loading amazing experiences...
+        Full Stack Developer
       </LoadingText>
     </LoadingContainer>
   );

@@ -440,10 +440,10 @@ const MobileYearChip = styled.button`
 const experiences = [
   {
     id: 'ecomwavez',
-    year: '2025',
+    year: '2026',
     role: 'Full Stack Developer',
     company: 'Ecomwavez',
-    period: 'Mar 2025 – Present',
+    period: 'Mar 2026 – Present',
     live: true,
     tech: ['React.js', 'Next.js', 'Node.js', 'Three.js', 'Vite'],
     points: [
@@ -454,10 +454,10 @@ const experiences = [
   },
   {
     id: 'freelance',
-    year: '2021',
+    year: '2022',
     role: 'Freelance Web Developer',
     company: 'Independent',
-    period: '2021 – Present',
+    period: '2022 – Present',
     live: true,
     tech: ['WordPress', 'Shopify', 'PHP', 'Custom Code'],
     points: [
@@ -468,10 +468,10 @@ const experiences = [
   },
   {
     id: 'cogito',
-    year: '2023',
+    year: '2024',
     role: 'Web Instructor',
     company: 'Cogito',
-    period: 'Nov 2023 – Aug 2025',
+    period: 'Nov 2024 – Aug 2026',
     live: false,
     tech: ['Mentoring', 'Web Design', 'Project Guidance'],
     points: [
