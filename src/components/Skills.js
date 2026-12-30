@@ -9,6 +9,12 @@ const SkillsSection = styled.section`
   align-items: center;
   padding: 6rem 2rem;
   position: relative;
+
+  @media (max-width: 768px) {
+    min-height: auto;
+    align-items: stretch;
+    padding: 5.5rem 1rem 3rem;
+  }
 `;
 
 const Container = styled.div`
@@ -34,6 +40,12 @@ const SkillsGrid = styled(motion.div)`
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 2rem;
   margin-top: 3rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
 `;
 
 const SkillCategory = styled(motion.div)`
@@ -43,6 +55,14 @@ const SkillCategory = styled(motion.div)`
   padding: 2rem;
   backdrop-filter: blur(10px);
   transition: all 0.3s ease;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    padding: 1.25rem;
+  }
 
   &:hover {
     background: rgba(255, 255, 255, 0.1);
@@ -59,6 +79,12 @@ const CategoryTitle = styled.h3`
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
 `;
 
 const SkillList = styled.div`
@@ -71,6 +97,7 @@ const SkillItem = styled(motion.div)`
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.75rem;
   padding: 0.75rem 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 
@@ -83,6 +110,7 @@ const SkillName = styled.span`
   font-size: 1rem;
   color: rgba(255, 255, 255, 0.9);
   font-weight: 500;
+  min-width: 0;
 `;
 
 const SkillLevel = styled.div`

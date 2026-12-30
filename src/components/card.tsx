@@ -10,7 +10,16 @@ import image7 from '../images/tailorweb.png';
 import image8 from '../images/web610org.png';
 
 const demoBtnClass =
-  "float-right bg-gradient-to-br from-[#667eea] to-[#764ba2] text-white !px-4 !py-2 rounded-lg !mr-3 !mt-[-6%]";
+  "float-right bg-gradient-to-br from-[#667eea] to-[#764ba2] text-white !px-4 !py-2 rounded-lg !mr-3 !mt-0 md:!mt-[-6%]";
+
+const projectCardClass =
+  "sticky top-[5.5rem] md:top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] w-full max-w-[1400px] rounded-xl overflow-hidden z-[5] p-4 md:p-6";
+
+const projectImageClass =
+  "w-full h-auto max-h-[36vh] object-contain object-center rounded-lg md:h-full md:max-h-none md:w-1/2";
+
+const projectContentClass =
+  "md:w-1/2 w-full px-2 md:px-6 space-y-4 !ml-0 md:!ml-9";
 
 const Work = () => {
   const containerRef = useRef(null);
@@ -100,18 +109,18 @@ const techStack5 = [
     <section
       id="work"
       ref={containerRef}
-      className="h-[400dvh] md:h-[800dvh] flex flex-col items-center gap-[20dvh] justify-center relative p-2 md:px-8"
+      className="h-auto min-h-[400dvh] md:h-[800dvh] md:min-h-0 flex flex-col items-center gap-[20dvh] justify-center relative p-2 md:px-8"
     >
       {/* Card 1 */}
       <motion.div
         style={{ scale: card1.scale }}
-        className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+        className={projectCardClass}
       >
         {/* Left Image */}
-        <img src={image4} alt="" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image4} alt="" className={projectImageClass} />
 
         {/* Right Content */}
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <a href="https://web610-fun.vercel.app/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">WEB610 Fun</h2>
           <p className="text-gray-300 text-base leading-relaxed">
@@ -147,13 +156,13 @@ const techStack5 = [
 {/* Card 2 */}
       <motion.div
         style={{ scale: card2.scale }}
-         className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+         className={projectCardClass}
       >
         {/* Left Image */}
-        <img src={image6} alt="" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image6} alt="" className={projectImageClass} />
 
         {/* Right Content */}
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <a href="https://venture-x-mocha.vercel.app/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">Venture X</h2>
           <p className="text-gray-300 text-base leading-relaxed">
@@ -189,13 +198,13 @@ const techStack5 = [
 {/* Card 3 */}
       <motion.div
         style={{ scale: card3.scale }}
-         className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+         className={projectCardClass}
       >
         {/* Left Image */}
-        <img src={image5} alt="" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image5} alt="" className={projectImageClass} />
 
         {/* Right Content */}
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <a href="https://lv-digital.vercel.app/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">Lehigh Valley Digital</h2>
           <p className="text-gray-300 text-base leading-relaxed">
@@ -232,13 +241,13 @@ const techStack5 = [
       {/* Card 4 */}
        <motion.div
         style={{ scale: card4.scale }}
-        className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+        className={projectCardClass}
       >
         {/* Left Image */}
-        <img src={image3} alt="" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image3} alt="" className={projectImageClass} />
 
         {/* Right Content */}
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <button
           type="button"
           onClick={() => setShowUnavailableModal(true)}
@@ -282,14 +291,14 @@ const techStack5 = [
       {/* Card 5 */}
        <motion.div
         style={{ scale: card5.scale }}
-        className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+        className={projectCardClass}
       >
         {/* Left Image */}
-        <img src={image1} alt="" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image1} alt="" className={projectImageClass} />
 
         {/* Right Content */}
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
-        <a href="https://naeemfoods.cc/" className="float-right bg-gradient-to-br from-[#667eea] to-[#764ba2] text-white !px-4 !py-2 rounded-lg !mr-3 !mt-[-6%]">Live Demo</a>
+        <div className={projectContentClass}>
+        <a href="https://naeemfoods.cc/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">E-Commerce Platform</h2>
           <p className="text-gray-300 text-base leading-relaxed">
            A modern e-commerce platform built with WordPress, WooCommerce, and custom plugins...
@@ -326,13 +335,13 @@ const techStack5 = [
 {/* Card 6 */}
       <motion.div
         style={{ scale: card6.scale }}
-        className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+        className={projectCardClass}
       >
         {/* Left Image */}
-        <img src={image2} alt="Spline360" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image2} alt="Spline360" className={projectImageClass} />
 
         {/* Right Content */}
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <a href="https://spline360.vercel.app/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">Spline360</h2>
           <p className="text-gray-300 text-base leading-relaxed">
@@ -368,11 +377,11 @@ const techStack5 = [
 {/* Card 7 */}
       <motion.div
         style={{ scale: card7.scale }}
-        className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+        className={projectCardClass}
       >
-        <img src={image7} alt="Tailor Web" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image7} alt="Tailor Web" className={projectImageClass} />
 
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <a href="https://tailor-web-iota.vercel.app/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">Tailor Web</h2>
           <p className="text-gray-300 text-base leading-relaxed">
@@ -408,11 +417,11 @@ const techStack5 = [
 {/* Card 8 */}
       <motion.div
         style={{ scale: card8.scale }}
-        className="sticky top-10 bg-black flex flex-col md:flex-row items-center justify-between min-h-[80dvh] max-w-[1400px] rounded-xl overflow-hidden z-[5] p-6"
+        className={projectCardClass}
       >
-        <img src={image8} alt="Web610 Org" className="h-full w-full md:w-1/2 object-contain rounded-lg" />
+        <img src={image8} alt="Web610 Org" className={projectImageClass} />
 
-        <div className="md:w-1/2 w-full px-6 space-y-4 !ml-9">
+        <div className={projectContentClass}>
         <a href="https://web610-org.vercel.app/" target="_blank" rel="noopener noreferrer" className={demoBtnClass}>Live Demo</a>
           <h2 className="text-lg font-medium bg-gradient-to-r from-[#667eea] to-[#764ba2] bg-clip-text text-transparent">Web610 Org</h2>
           <p className="text-gray-300 text-base leading-relaxed">
